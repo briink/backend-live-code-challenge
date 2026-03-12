@@ -15,4 +15,4 @@ python-dotenv>=1.0.1
 
 # Development and Testing
 pytest>=8.0.2
-black==25.1.0
+black==26.3.1
